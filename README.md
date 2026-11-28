@@ -106,11 +106,15 @@ I'm a **Full-Stack Developer** based in **Bengaluru, India**, and a 2026 Compute
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ritigya04&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ritigya04&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=0D1117" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ritigya04&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6" alt="Contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ritigya04/ritigya04/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ritigya04/ritigya04/output/github-snake.svg" />
+    <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/ritigya04/ritigya04/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
 ---
